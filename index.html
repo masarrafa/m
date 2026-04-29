@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>masarra Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">M</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#about">من أنا</a></li>
+                <li><a href="#skills">المهارات</a></li>
+                <li><a href="#projects">المشاريع</a></li>
+                <li><a href="#contact">اتصل بي</a></li>
+            </ul>
+        </nav>
+        <button id="theme-toggle"><i class="fas fa-moon"></i></button>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="profile-frame">
+                <img src="y.jfif" class="profile">
+            </div>
+            <div class="hero-text">
+                <h1>مرحباً، أنا <span>مسرة</span></h1>
+                <h3>Software Engineer</h3>
+                <p>متخصصة في تطوير الويب وحلول البرمجيات المبتكرة.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+                <a href="#" class="cv-btn">تحميل السيرة الذاتية</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about reveal">
+        <div class="container">
+            <h2>من أنا</h2>
+            <div class="about-card">
+                <p>أنا طالبة في هندسة برمجيات، شغوفة بالبرمجة وتصميم المواقع الاحترافية. أعمل حالياً على تطوير مهاراتي في بناء الأنظمة المتكاملة.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills reveal">
+        <h2>المهارات</h2>
+        <div class="skills-grid">
+            <div class="skill-circle"><span>HTML</span></div>
+            <div class="skill-circle"><span>CSS</span></div>
+            <div class="skill-circle"><span>JS</span></div>
+            <div class="skill-circle"><span>PHP</span></div>
+            <div class="skill-circle"><span>MySQL</span></div>
+            <div class="skill-circle"><span>Python</span></div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects reveal">
+        <h2>المشاريع</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="p-img">💻</div>
+                <h4> تصميم واجهة موقع معهد</h4>
+                <p>تصميم واجهة حديثة لموقع معهد تشمل الصفحة الرئيسية والأقسام والتسجيل.</p>
+                <button class="project-btn">عرض المشروع</button>
+            </div>
+            <div class="project-card">
+                <div class="p-img">📱</div>
+                <h4>تصميم بورتفوليو شخصي</h4>
+                <p>موقع شخصي لعرض المهارات، المشاريع، وطرق التواصل</p>
+                <button class="project-btn">عرض المشروع</button>
+            </div>
+            <div class="project-card">
+                <div class="p-img">📊</div>
+                <h4>تصميم متجر إلكتروني</h4>
+                <p>واجهة متجر عصري لعرض المنتجات، السلة، والعروض</p>
+                <button class="project-btn">عرض المشروع</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact reveal">
+        <h2>اتصل بي</h2>
+        <form class="contact-form">
+            <div class="form-row">
+                <input type="text" placeholder="الاسم" required>
+                <input type="email" placeholder="البريد الإلكتروني" required>
+            </div>
+            <textarea placeholder="الرسالة" rows="5"></textarea>
+            <button type="submit" class="submit-btn">إرسال</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 جميع الحقوق محفوظة</p>
+    </footer>
+
+    <script src="j.js"></script>
+</body>
+</html>
